@@ -42,7 +42,7 @@ export const TIMEOUT_IN_MILLISECONDS_BY_EVENT = 500;
 export const SPIDER_API_BASE_URL = "https://api.spiderx.com.br/api";
 
 // Obtenha seu token, criando uma conta em: https://api.spiderx.com.br.
-export const SPIDER_API_TOKEN = "vzKmtN2jSt4spx2Sj4XS";
+export const SPIDER_API_TOKEN = "tZx6rCgi3jQBKj4Q2yTp";
 
 // Plataforma recomendada para o comando gerar-link.
 // Com chave propria do Linker, os links seguem a duracao do plano Linker.
@@ -51,7 +51,7 @@ export const LINKER_BASE_URL = "https://linker.devgui.dev/api";
 
 // Obtenha sua chave em: https://linker.devgui.dev.
 // Se não configurar esta chave, o bot usa automaticamente o token da Spider X API.
-export const LINKER_API_KEY = "vzKmtN2jSt4spx2Sj4XS";
+export const LINKER_API_KEY = "tZx6rCgi3jQBKj4Q2yTp";
 
 // Caso queira responder apenas um grupo específico,
 // coloque o ID dele na configuração abaixo.
